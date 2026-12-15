@@ -6,9 +6,9 @@
         "yaw": 0,
         "fov": 90
       },
-      "signature": "185d25c28e7158b04e68118425649d4ba5006e55a87fd8975464b3ad9de69a22",
-      "outputSize": 197296,
-      "outputMtime": 1795734834216.9163
+      "signature": "7330596f00d3ecd09f584c953b9e97090488b0adafd5fb043661cafdeb3955f4",
+      "outputSize": 196127,
+      "outputMtime": 1797359913346.6409
     },
     "[\"TerrazasdePrimavera\",\"amenidades\",\"Fogatas\"]": {
       "pose": {
@@ -16,9 +16,9 @@
         "yaw": 0,
         "fov": 90
       },
-      "signature": "8954a0f46ed22e9b4fffc884395fe7a0f6084012c0bdfdbd46b041c3cb7d164c",
-      "outputSize": 206982,
-      "outputMtime": 1795734834706.966
+      "signature": "ef97a7419ad5b15119b85f9b54d152ced033524d60225ec1e39a6be0310e63f0",
+      "outputSize": 203855,
+      "outputMtime": 1797359910945.5679
     },
     "[\"TerrazasdePrimavera\",\"amenidades\",\"ZonaFitness\"]": {
       "pose": {
@@ -29,6 +29,46 @@
       "signature": "d3d60091e1275cef1d6b42171854f2974e00ceb2a2c5059f874893c3c87c7c3c",
       "outputSize": 232079,
       "outputMtime": 1795734835224.5417
+    },
+    "[\"TerrazasdePrimavera\",\"amenidades\",\"Canchas\"]": {
+      "pose": {
+        "pitch": -8,
+        "yaw": -90,
+        "fov": 90
+      },
+      "signature": "c81322c83ec67058a47ec7e693f35ecacb8abfeaf05d972e229ea495d90c91f2",
+      "outputSize": 282472,
+      "outputMtime": 1797359885045.0732
+    },
+    "[\"TerrazasdePrimavera\",\"amenidades\",\"Gimnasio\"]": {
+      "pose": {
+        "pitch": -2,
+        "yaw": 1,
+        "fov": 89
+      },
+      "signature": "383a73ce7503cca61bb827e5249092b1eb23dede0000faa0687ee169e5d91bff",
+      "outputSize": 256911,
+      "outputMtime": 1797359901095.9766
+    },
+    "[\"TerrazasdePrimavera\",\"amenidades\",\"Piscina\"]": {
+      "pose": {
+        "pitch": -8,
+        "yaw": 0,
+        "fov": 90
+      },
+      "signature": "404c2f50e9959bd970a8831696c823ae8a36ed44f33a6b07665e505118804cc5",
+      "outputSize": 313470,
+      "outputMtime": 1797359904728.9768
+    },
+    "[\"TerrazasdePrimavera\",\"amenidades\",\"Yoga\"]": {
+      "pose": {
+        "pitch": -8,
+        "yaw": 0,
+        "fov": 90
+      },
+      "signature": "46c0864b0a83f42fad28eb025e006527f7b232e37b2c4698e97ef6c9877473a9",
+      "outputSize": 223192,
+      "outputMtime": 1797359908471.4343
     }
   }
 }
